@@ -8,4 +8,4 @@ repository = "https://github.com/ishaq2321/zed-clean"
 
 [grammars.clean]
 repository = "https://github.com/ishaq2321/tree-sitter-clean"
-commit = "2b0fe49"
+commit = "2b0fe499d4002ba6fb3b8beeb20feccf44f6b976"
